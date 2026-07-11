@@ -1,0 +1,6 @@
+{
+  "name": "Zetta Cloud",
+  "description": "Secure, fast, and reliable cloud storage powered by Catbox.moe and Firebase",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
